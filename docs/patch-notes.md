@@ -38,3 +38,4 @@
 - patch 37 — whale-trail — solana buy watch
 - patch 38 — whale-trail — solana buy watch
 - patch 39 — whale-trail — solana buy watch
+- patch 40 — whale-trail — solana buy watch
