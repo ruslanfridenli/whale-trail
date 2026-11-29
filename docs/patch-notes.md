@@ -83,3 +83,4 @@
 - patch 82 — whale-trail — solana buy watch
 - patch 83 — whale-trail — solana buy watch
 - patch 84 — whale-trail — solana buy watch
+- patch 85 — whale-trail — solana buy watch
