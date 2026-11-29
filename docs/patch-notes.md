@@ -126,3 +126,4 @@
 - patch 6 — whale-trail — solana buy watch
 - patch 122 — whale-trail — solana buy watch
 - patch 123 — whale-trail — solana buy watch
+- patch 124 — whale-trail — solana buy watch
