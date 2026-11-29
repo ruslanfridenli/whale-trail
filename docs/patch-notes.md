@@ -104,3 +104,4 @@
 - patch 103 — whale-trail — solana buy watch
 - patch 104 — whale-trail — solana buy watch
 - patch 105 — whale-trail — solana buy watch
+- patch 106 — whale-trail — solana buy watch
