@@ -15,3 +15,4 @@
 - patch 14 — whale-trail — solana buy watch
 - patch 15 — whale-trail — solana buy watch
 - patch 16 — whale-trail — solana buy watch
+- patch 17 — whale-trail — solana buy watch
