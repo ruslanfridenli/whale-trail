@@ -120,3 +120,4 @@
 - patch 118 — whale-trail — solana buy watch
 - patch 119 — whale-trail — solana buy watch
 - patch 120 — whale-trail — solana buy watch
+- patch 3 — whale-trail — solana buy watch
