@@ -129,3 +129,4 @@
 - patch 124 — whale-trail — solana buy watch
 - patch 125 — whale-trail — solana buy watch
 - patch 126 — whale-trail — solana buy watch
+- patch 127 — whale-trail — solana buy watch
