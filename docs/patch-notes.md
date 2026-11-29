@@ -71,3 +71,4 @@
 - patch 70 — whale-trail — solana buy watch
 - patch 71 — whale-trail — solana buy watch
 - patch 72 — whale-trail — solana buy watch
+- patch 73 — whale-trail — solana buy watch
