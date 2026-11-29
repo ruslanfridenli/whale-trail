@@ -28,3 +28,4 @@
 - patch 27 — whale-trail — solana buy watch
 - patch 28 — whale-trail — solana buy watch
 - patch 29 — whale-trail — solana buy watch
+- patch 30 — whale-trail — solana buy watch
