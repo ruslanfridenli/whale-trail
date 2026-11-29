@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>whale-trail — solana buy watch</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>whale-trail <span class="dot">◎</span></h1>
+  <p class="tagline">watch solana wallets — get pinged when they buy tokens.</p>
+  <nav class="lang"><button data-lang="en" class="on">en</button><button data-lang="de">de</button></nav>
+</header>
+
+<main>
+  <section class="panel">
+    <h2 data-i="watch">tracked wallets</h2>
+    <div class="addrow">
+      <input id="addr" type="text" placeholder="solana address…" spellcheck="false">
+      <input id="name" type="text" placeholder="label (optional)" spellcheck="false">
+      <button id="add" class="primary">+ add</button>
+    </div>
+    <div id="wallets" class="wallets"></div>
+    <div class="btncol">
+      <button id="demo" data-i="demo">▶ start demo feed</button>
+      <button id="notify" data-i="notify">🔔 enable notifications</button>
+      <button id="import" data-i="import">⇪ import csv/json</button>
+      <input id="impfile" type="file" accept=".csv,.json" hidden>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 data-i="feed">live buys</h2>
+    <canvas id="cv"></canvas>
+    <div id="feed" class="feed"><p class="dim" data-i="empty">no buys yet — add a wallet or start the demo feed</p></div>
+  </section>
+
+  <section class="panel">
+    <h2 data-i="self">run your own watcher</h2>
+    <p class="dim" data-i="selftxt">this static build ships a simulated feed. for real on-chain monitoring run the node backend from the repo: <code>npm install && npm run dev</code>, then point it at a helius / quicknode rpc url. wallets never leave this browser.</p>
+  </section>
+</main>
+
+<footer><p>demo data is simulated · not financial advice · <span data-i="disc">always verify on-chain</span></p></footer>
+<script src="app.js"></script>
+</body>
+</html>
