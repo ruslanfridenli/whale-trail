@@ -99,3 +99,4 @@
 - patch 98 — whale-trail — solana buy watch
 - patch 99 — whale-trail — solana buy watch
 - patch 100 — whale-trail — solana buy watch
+- patch 101 — whale-trail — solana buy watch
