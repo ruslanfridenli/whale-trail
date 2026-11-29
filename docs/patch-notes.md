@@ -59,3 +59,4 @@
 - patch 58 — whale-trail — solana buy watch
 - patch 59 — whale-trail — solana buy watch
 - patch 60 — whale-trail — solana buy watch
+- patch 61 — whale-trail — solana buy watch
