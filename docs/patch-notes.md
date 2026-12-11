@@ -107,7 +107,6 @@
 - patch 106 — whale-trail — solana buy watch
 - patch 107 — whale-trail — solana buy watch
 - patch 108 — whale-trail — solana buy watch
-- patch 1 — whale-trail — solana buy watch
 - patch 109 — whale-trail — solana buy watch
 - patch 110 — whale-trail — solana buy watch
 - patch 111 — whale-trail — solana buy watch
@@ -120,8 +119,10 @@
 - patch 118 — whale-trail — solana buy watch
 - patch 119 — whale-trail — solana buy watch
 - patch 120 — whale-trail — solana buy watch
-- patch 3 — whale-trail — solana buy watch
-- patch 4 — whale-trail — solana buy watch
-- patch 5 — whale-trail — solana buy watch
-- patch 6 — whale-trail — solana buy watch
-- patch 7 — whale-trail — solana buy watch
+- patch 122 — whale-trail — solana buy watch
+- patch 123 — whale-trail — solana buy watch
+- patch 124 — whale-trail — solana buy watch
+- patch 125 — whale-trail — solana buy watch
+- patch 126 — whale-trail — solana buy watch
+- patch 127 — whale-trail — solana buy watch
+- patch 128 — whale-trail — solana buy watch
